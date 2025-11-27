@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+ <link rel="stylesheet" href="css/styles.css">
+  <header>
+    <h2 id="welcome">Welcome, [User Name]</h2>
+  </header>
+  <main>
+    <div class="controls">
+      <input type="text" id="search" placeholder="Search by name">
+      <select id="loanTypeFilter">
+        <option value="">All Loan Types</option>
+        <option value="Home Loan">Home Loan</option>
+        <option value="Personal Loan">Personal Loan</option>
+        <option value="Education Loan">Education Loan</option>
+        <option value="Gold Loan">Gold Loan</option>
+        <option value="Vehicle Loan">Vehicle Loan</option>
+        <option value="Business Loan">Business Loan</option>
+      </select>
+    </div>
+    <div class="dashboard-container">
+      <table id="loanTable"></table>
+    </div>
+  </main>
+  <footer>
+    <button id="logout">Logout</button>
+  </footer>
+  <div id="toast-container" class="toast-container"></div>
+  <script src="js/utils.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
